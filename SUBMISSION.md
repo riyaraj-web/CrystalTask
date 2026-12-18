@@ -16,7 +16,7 @@
 - Employee: `aarav` / `crystal` (or any of the 20 employees)
 
 ### GitHub Repository
-**Repository**: [Will be added after GitHub push]
+**Repository**: https://github.com/riyaraj-web/Crystal
 
 ---
 
